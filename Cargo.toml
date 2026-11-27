@@ -21,10 +21,10 @@ pollster = "0.2.4"
 profiling = { version = "1", default-features = false }
 
 #   Now using Rend3-hp.
-rend3 = { version = "^0.23.0", git = 'https://github.com/John-Nagle/rend3-hp', branch = "wgpu23safe" }
-rend3-egui = { version = "^0.23.0", git = 'https://github.com/John-Nagle/rend3-hp', branch = "wgpu23safe" }
-rend3-framework = { version = "^0.23.0", git = 'https://github.com/John-Nagle/rend3-hp', branch = "wgpu23safe" }
-rend3-routine = { version = "^0.23.0", git = 'https://github.com/John-Nagle/rend3-hp', branch = "wgpu23safe" }
+rend3 = { version = "^0.30", git = 'https://github.com/John-Nagle/rend3-hp.git', branch = "wgpu30" }
+rend3-egui = { version = "^0.30", git = 'https://github.com/John-Nagle/rend3-hp.git', branch = "wgpu30" }
+rend3-framework = { version = "^0.30", git = 'https://github.com/John-Nagle/rend3-hp.git', branch = "wgpu30" }
+rend3-routine = { version = "^0.30", git = 'https://github.com/John-Nagle/rend3-hp.git', branch = "wgpu30" }
 # Winit integration with egui (turn off the clipboard feature)
 egui-winit = { version = "0.29", default-features = false, features = ["links", "wayland"] }
 
@@ -33,7 +33,7 @@ egui-winit = { version = "0.29", default-features = false, features = ["links", 
 # Importing png's
 image = { version = "0.24.3", default-features = false, features = ["png", "jpeg"] }
 
-glam = { version = "0.28", features = ["bytemuck", "serde"]}
+glam = { version = "0.34", features = ["bytemuck", "serde"]}
 #   Embedding shaders. This forces shaders to be compiled into the executable
 #   rather than loaded at run time. That's because rust-embed won't work cross platoform
 #   where source and target file systems are different. Version must match that used in rend3 so 
@@ -48,7 +48,7 @@ rustc-hash = "1"
 smallvec = "1"
 tracy-client = {version = "0.17", optional = true }
 #### wgpu-profiler = "0.8.0"
-wgpu-profiler = "0.19"
+wgpu-profiler = "0.28"
 
 #   Others
 argparse = "0.2.2"

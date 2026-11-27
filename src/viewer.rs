@@ -349,7 +349,7 @@ impl SceneViewer {
     }
 }
 impl rend3_framework::App for SceneViewer {
-    const HANDEDNESS: rend3::types::Handedness = rend3::types::Handedness::Right;
+
 /*
     fn create_iad<'a>(
         &'a mut self,
@@ -367,6 +367,9 @@ impl rend3_framework::App for SceneViewer {
         })
     }
 */
+
+    fn get_handedness(&self) -> rend3::types::Handedness {
+        rend3::types::Handedness::Right }
     
     fn create_iad<'a>(
         &'a mut self,
@@ -734,7 +737,7 @@ impl SceneViewer {
                 println!("Outputing gpu timing chrome trace to profile.json");
                 wgpu_profiler::chrometrace::write_chrometrace(
                     Path::new("profile.json"),
-                    stats,
+                    stats.as_slice(),
                 )
                 .unwrap();
             } else {
