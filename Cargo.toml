@@ -46,7 +46,7 @@ winit = "0.30"
 
 rustc-hash = "1"
 smallvec = "1"
-tracy-client = {version = "0.17", optional = true }
+tracy-client = {version = "0.18", optional = true }
 #### wgpu-profiler = "0.8.0"
 wgpu-profiler = "0.28"
 
@@ -64,5 +64,3 @@ anyhow = "1.0"
 indoc = "1.0"
 cfg-if = "1.0"
 
-[workspace.dependencies]
-wgpu = "23"
